@@ -25,4 +25,4 @@ When all content for release is merged into the master branch perform the follow
 13. For Tag and Title put 'vx.y.z' where x.y.z are the major/minor/patch version of the nuget package you just released 
 14. For Release notes put the release notes from the nuspec pacage - along with any other documentation you would like to include with the release
 15. Click Publish Release
-16. Et Voila! You have now released the Nexmo.Csharp
+16. Et Voila! You have now released the Nexmo.Csharp.Client
